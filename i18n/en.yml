@@ -1,0 +1,6 @@
+cookies_message: '**We use cookies** that are necessary and, with your permission, cookies to analyse site usage, measure Google Ads results and display videos.'
+cookies_opts: |-
+  necessary | Necessary | Basic website functions
+  analytics | Analytics | Usage statistics with Google Analytics
+  ads_measurement | Ad measurement | Measure contacts attributed to Google Ads
+  media | Media | Video content (YouTube)
